@@ -1,0 +1,26 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 100 100" width="100" height="100">
+  <!--
+    THE FAVICON, AND THE ONLY HAND-AUTHORED CUT OF THE MARK IN THIS BRAND.
+
+    Grab supplied no plated emblem, no favicon, and no symbol at all — the
+    source file (grab_logo.jpg) is a wordmark-only lockup on a green field, the
+    same situation Zepto is in. <link rel="icon"> takes a whole file and cannot
+    address a sub-rectangle the way AssetRef.rect does everywhere else, so this
+    could not be cropped from the wordmark cut either — a horizontal wordmark
+    squeezed into a 1:1 tile reads as an illegible green smear at 16px.
+
+    So this is a DELIBERATE DERIVATIVE, not a re-cut of supplied artwork: a
+    rounded plate in the brand primary, carrying a single bold "G" set as type
+    rather than as a hand-traced glyph-path — because inventing a bespoke
+    letterform for a company's initial is exactly the "subtly-wrong trademark"
+    failure this file's sibling brands warn against. A plain bold sans "G" is
+    legible and uncontroversial at 16-32px, which is the only size this file is
+    ever seen at.
+
+    `rx`/`ry` matches shape.squircle's rounding language (a plain rounded rect,
+    not Swiggy's continuous squircle curve — Grab's mark has no plate to match).
+  -->
+  <rect width="100" height="100" rx="20" ry="20" fill="#00B14F"/>
+  <text x="50" y="70" font-family="Arial, Helvetica, sans-serif" font-weight="700"
+        font-size="62" fill="#FFFFFF" text-anchor="middle">G</text>
+</svg>
